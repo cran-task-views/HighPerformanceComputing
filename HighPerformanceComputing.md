@@ -235,12 +235,8 @@ functions are planned for later R releases.
     models in parallel (for the algorithm `"saem"`).
 -   The `r pkg("parabar")` package implements a progress bar for parallel applications; the 
     `r pkg("doParabar")` package builds on this with a `foreach`  parallel adapter for `parabar` backends.
--   The `r pkg("fastglm")` package by Huling fits generalized linear models and related models
-    (negative binomial, zero-truncated, hurdle, zero-inflated, two-part, ordinal, and multinomial)
-    with compiled code. It accumulates the weighted cross products in parallel via `OpenMP`, with
-    results identical for any number of threads, runs bootstrap refits and fits of many responses
-    in parallel worker processes, and fits models to sparse, memory-mapped (`r pkg("bigmemory")`),
-    or streamed data read in blocks from databases or Parquet files.
+-   The `r pkg("fastglm")` package fits GLMs and related models via `OpenMP`, runs bootstrap refits and fits
+    of many responses in parallel worker processes, and fits models to sparse, memory-mapped or streamed data.
 
 ### Parallel computing: GPUs
 
